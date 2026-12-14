@@ -46,7 +46,6 @@ najlepszy_wynik = float("inf")
 
 t0 = time.time()
 
-# Sprawdzamy każdy możliwy punkt startowy (indeksy od 0)
 for start in range(len(d)):
     trasa = nearest_neighbor(d, start)
     dlugosc = tour_length(trasa, d)
@@ -58,7 +57,6 @@ for start in range(len(d)):
 
 czas = time.time() - t0
 
-# +1 żeby numery miast zgadzały się z Excelem (od 1 zamiast od 0)
 najlepsza_trasa_excel = [m + 1 for m in najlepsza_trasa]
 
 print("MIN:", min(wyniki))
